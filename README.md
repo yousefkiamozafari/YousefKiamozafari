@@ -124,7 +124,7 @@ My work explores how well-designed prompts and engineering guardrails can make A
   <a href="https://github.com/yousefkiamozafari">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/yousef-kiamozafary/">
+  <a href="https://www.linkedin.com/in/yousef-kiamozafari-89170a3b0/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
