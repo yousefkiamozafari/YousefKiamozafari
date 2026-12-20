@@ -5,15 +5,15 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,55:161B22,100:8957E5&text=Yousef%20Kiamozafari&fontColor=E6EDF3&fontSize=42&fontAlignY=38&desc=Software%20Developer%20%7C%20Python%20%26%20AI%20Developer%20Tooling&descAlignY=59&descSize=15&animation=fadeIn"
+    src="https://raw.githubusercontent.com/yousefkiamozafari/YousefKiamozafari/main/assets/profile-hero.svg"
     width="100%"
-    alt="Yousef Kiamozafari — Python and AI developer tooling"
+    alt="Yousef Kiamozafari — Software Engineering, Prompt Engineering, and AI Workflow Design"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=BF91F3&center=true&vCenter=true&width=760&lines=Building+tools+for+AI-powered+software+engineering;Python+%7C+Developer+Tooling+%7C+Automation;Make+workflows+more+reliable%2C+repeatable%2C+and+safe"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=850&color=BF91F3&center=true&vCenter=true&width=820&lines=Designing+precise+prompts+for+AI+coding+agents;Building+reliable+Python+developer+tools;Turning+complex+workflows+into+verifiable+engineering"
     alt="Animated introduction"
   />
 </p>
@@ -31,13 +31,13 @@
 
 ## About
 
-I'm a software developer interested in **Python, AI-assisted software engineering, and developer tooling**. I enjoy turning complex development workflows into practical tools with clear rules, repeatable checks, and useful feedback.
+I build practical software and AI-enabled developer tools at the intersection of **Python, prompt engineering, and AI-assisted software engineering**. I focus on turning complex tasks into structured instructions, repeatable workflows, and verifiable outcomes.
 
-My current focus is making AI coding workflows more reliable: keeping changes within scope, catching issues before shipping, and preserving the context developers need to continue their work.
+My work explores how well-designed prompts and engineering guardrails can make AI coding agents more predictable, secure, and useful throughout the software development lifecycle.
 
-- **Primary language:** Python
-- **Focus areas:** AI coding agents, workflow automation, CLI tooling, and software quality
-- **Engineering principles:** Deterministic checks, clear scope, root-cause debugging, and verifiable results
+- **Core focus:** Prompt engineering for AI coding agents and structured agent workflows
+- **Software:** Python, CLI tooling, and workflow automation
+- **Engineering practices:** Scope control, evidence-based debugging, validation, and context-preserving handoffs
 
 ## Featured Project
 
@@ -80,11 +80,11 @@ My current focus is making AI coding workflows more reliable: keeping changes wi
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-8957E5?style=for-the-badge" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/AI_Coding_Agents-238636?style=for-the-badge" alt="AI coding agents" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/AI_Coding_Agents-8957E5?style=for-the-badge" alt="AI coding agents" />
   <img src="https://img.shields.io/badge/Workflow_Automation-30363D?style=for-the-badge" alt="Workflow automation" />
-  <img src="https://img.shields.io/badge/CLI_Tooling-161B22?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="CLI tooling" />
 </p>
 
 ## GitHub Activity
@@ -124,13 +124,13 @@ My current focus is making AI coding workflows more reliable: keeping changes wi
   <a href="https://github.com/yousefkiamozafari">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/yousef-kiamozafari-89170a3b0/">
+  <a href="https://www.linkedin.com/in/yousef-kiamozafary/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
 <p align="center">
-  <i>Build deliberately. Verify continuously. Ship responsibly.</i>
+  <i>Build deliberately. Prompt precisely. Verify continuously.</i>
 </p>
 
 <p align="center">
