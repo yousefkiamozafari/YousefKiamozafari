@@ -182,6 +182,7 @@ Specra is built around a simple idea: AI-assisted development should be structur
 <p align="center">
   <a href="https://github.com/yousefkiamozafari"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
   <a href="https://www.linkedin.com/in/yousef-kiamozafari-89170a3b0/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="https://x.com/Yousef_Kia"><img src="https://img.shields.io/badge/X-Follow%20me-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile" /></a>
 </p>
 
 <p align="center">
@@ -190,6 +191,8 @@ Specra is built around a simple idea: AI-assisted development should be structur
   <a href="https://github.com/yousefkiamozafari/specra">Specra</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/yousef-kiamozafari-89170a3b0/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/Yousef_Kia">X</a>
 </p>
 
 <p align="center">
