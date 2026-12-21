@@ -136,9 +136,9 @@ The unified gate reports structured results for plan validation, scope checking,
 #### Quality & Compatibility
 
 - **Runtime:** Python 3.11+ with the Python standard library; no third-party Python runtime dependencies.
-- **Automated validation:** `python scripts/validate_repo.py` checks skill metadata, relative references, vendor-neutrality, and runs the skill unit-test suites.
-- **CI matrix:** GitHub Actions is configured for Ubuntu and Windows with Python 3.11, 3.12, and 3.13.
-- **Agent compatibility:** Claude Code, OpenAI Codex CLI, Cursor, OpenCode, and Google Antigravity.
+- **Automated validation:** [`scripts/validate_repo.py`](https://github.com/yousefkiamozafari/specra/blob/main/scripts/validate_repo.py) checks skill metadata, relative references, vendor-neutrality, and runs the skill unit-test suites.
+- **CI matrix:** [GitHub Actions](https://github.com/yousefkiamozafari/specra/blob/main/.github/workflows/ci.yml) is configured for Ubuntu and Windows with Python 3.11, 3.12, and 3.13.
+- **Agent compatibility:** Claude Code, OpenAI Codex CLI, Cursor, OpenCode, and Google Antigravity. A [GitHub Actions PR guard example](https://github.com/yousefkiamozafari/specra/blob/main/examples/github-actions/specra-pr-guard.yml) is also included.
 
 <p align="center">
   <a href="https://github.com/yousefkiamozafari/specra">
